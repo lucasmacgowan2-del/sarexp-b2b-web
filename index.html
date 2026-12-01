@@ -258,7 +258,6 @@ footer { background: #0f172a; color: #94a3b8; padding: 44px 0 36px 0; font-size:
     <!-- CTAS & ACTIONS (DESKTOP) -->
     <div class="nav-actions">
       <a href="https://portal.sarexp.com/" class="btn-login"><i class="fa-solid fa-user-lock"></i> Acceso Portal</a>
-      <a href="#contacto" class="btn-cta">Solicitar Cuenta</a>
     </div>
 
     <!-- HAMBURGER BUTTON (MOBILE ONLY) -->
@@ -307,7 +306,6 @@ footer { background: #0f172a; color: #94a3b8; padding: 44px 0 36px 0; font-size:
 
   <div class="drawer-actions">
     <a href="https://portal.sarexp.com/" class="btn-mobile-portal" onclick="closeDrawer()"><i class="fa-solid fa-user-lock"></i> INGRESAR AL PORTAL</a>
-    <a href="#contacto" class="btn-mobile-cta" onclick="closeDrawer()"><i class="fa-solid fa-paper-plane"></i> SOLICITAR CUENTA</a>
   </div>
 </div>
 
@@ -344,9 +342,6 @@ footer { background: #0f172a; color: #94a3b8; padding: 44px 0 36px 0; font-size:
     </div>
 
     <div class="hero-btns">
-      <a href="https://wa.me/13054688404" target="_blank" class="btn-wa">
-        <i class="fa-brands fa-whatsapp fa-lg"></i> Consultar por WhatsApp
-      </a>
       <a href="mailto:contacto@sarexp.com" class="btn-email">
         <i class="fa-solid fa-envelope"></i> contacto@sarexp.com
       </a>
@@ -444,7 +439,6 @@ footer { background: #0f172a; color: #94a3b8; padding: 44px 0 36px 0; font-size:
           <span class="card-tag">A Solicitud del Cliente</span>
           <h3>4. Control de Daños & Fotos Opcionales</h3>
           <p>Si lo solicitás expresamente, inspeccionamos el estado físico al arribar y tomamos fotografías de la mercadería antes del despacho internacional o tramitamos devoluciones al proveedor.</p>
-          <a href="#contacto" class="card-link">Solicitar Inspección de Carga <i class="fa-solid fa-arrow-right"></i></a>
         </div>
       </div>
 
@@ -550,13 +544,6 @@ footer { background: #0f172a; color: #94a3b8; padding: 44px 0 36px 0; font-size:
             <span>Lunes a Viernes: 08:30 – 17:30 hs (EST)</span>
           </div>
         </div>
-        <div class="info-row">
-          <i class="fa-solid fa-phone"></i>
-          <div>
-            <strong>WhatsApp Comercial Directo</strong>
-            <span><a href="https://wa.me/13054688404" target="_blank" style="color:#1e3a8a;font-weight:700;">+1 (305) 468-8404</a></span>
-          </div>
-        </div>
 
         <a href="https://maps.google.com/?q=6993+NW+82nd+Ave+Suite+28+Miami+FL+33166" target="_blank" class="btn-maps">
           <i class="fa-solid fa-diamond-turn-right"></i> Abrir Ubicación en Google Maps
@@ -590,7 +577,7 @@ footer { background: #0f172a; color: #94a3b8; padding: 44px 0 36px 0; font-size:
           <i class="fa-solid fa-chevron-down"></i>
         </div>
         <div class="faq-ans">
-          Por motivos de seguridad y control operativo, no asignamos Suites de depósito de forma automática en la web. Al completar el formulario comercial o escribirnos por WhatsApp, un ejecutivo de cuenta evalúa tu perfil operativo y te envía tu número de Suite e instrucciones de etiquetado para tus proveedores.
+          Por motivos de seguridad y control operativo, no asignamos Suites de depósito de forma automática en la web. Escribinos a contacto@sarexp.com: un ejecutivo de cuenta evalúa tu perfil operativo y te envía tu número de Suite e instrucciones de etiquetado para tus proveedores.
         </div>
       </div>
 
@@ -638,14 +625,14 @@ footer { background: #0f172a; color: #94a3b8; padding: 44px 0 36px 0; font-size:
   </div>
 </section>
 
-<!-- FORMULARIO DE CALIFICACIÓN COMERCIAL & CONTACTO -->
+<!-- CONTACTO -->
 <section class="section section-alt" id="contacto">
   <div class="wrap">
     <div class="contact-grid">
       
       <div class="contact-info">
-        <h2>Solicitá tu Cuenta o Cotización Comercial</h2>
-        <p>Completá el formulario para evaluar tu perfil de carga y asignar tu Suite de depósito en Miami. Te responderemos a la brevedad con tarifarios a medida.</p>
+        <h2>Contacto</h2>
+        <p>Para consultas comerciales, escribinos por correo.</p>
         
         <div class="cinfo-row">
           <i class="fa-solid fa-location-dot"></i>
@@ -656,77 +643,12 @@ footer { background: #0f172a; color: #94a3b8; padding: 44px 0 36px 0; font-size:
         </div>
 
         <div class="cinfo-row">
-          <i class="fa-brands fa-whatsapp"></i>
-          <div>
-            <strong>WhatsApp Comercial Directo</strong>
-            <a href="https://wa.me/13054688404" target="_blank">+1 (305) 468-8404</a>
-          </div>
-        </div>
-
-        <div class="cinfo-row">
           <i class="fa-solid fa-envelope"></i>
           <div>
             <strong>Correo Electrónico Oficial</strong>
             <a href="mailto:contacto@sarexp.com">contacto@sarexp.com</a>
           </div>
         </div>
-
-        <a href="https://wa.me/13054688404" target="_blank" class="btn-wa-full">
-          <i class="fa-brands fa-whatsapp fa-lg"></i> Hablar por WhatsApp con un Asesor
-        </a>
-      </div>
-
-      <!-- FORM CON OPCIÓN OTRO Y PROTECCIÓN TEMPORAL ANTI-BOT -->
-      <div class="form-card">
-        <h3>Calificación Comercial de Carga</h3>
-        <p>Ingresá tus datos corporativos para evaluar tu operación.</p>
-        
-        <form id="form" onsubmit="sendForm(event)">
-          <!-- HONEYPOT ANTI-BOT -->
-          <input type="text" id="hp" style="display:none" tabindex="-1" autocomplete="off">
-          
-          <div class="field-row">
-            <div class="field">
-              <label>Nombre de Contacto *</label>
-              <input type="text" id="f-name" placeholder="Tu Nombre completo" required>
-            </div>
-            <div class="field">
-              <label>Empresa / Razón Social *</label>
-              <input type="text" id="f-company" placeholder="Nombre de tu marca o empresa" required>
-            </div>
-          </div>
-
-          <div class="field-row">
-            <div class="field">
-              <label>Correo Corporativo *</label>
-              <input type="email" id="f-email" placeholder="tu@empresa.com" required>
-            </div>
-            <div class="field">
-              <label>Teléfono / WhatsApp *</label>
-              <input type="tel" id="f-phone" placeholder="+1 305..." required>
-            </div>
-          </div>
-
-          <div class="field-row">
-            <div class="field">
-              <label>País de Destino *</label>
-              <input type="text" id="f-country" placeholder="Ej: Chile, Uruguay, Colombia..." required>
-            </div>
-            <div class="field">
-              <label>Servicio Requerido *</label>
-              <select id="f-service" required>
-                <option value="Recepción, control y reembalaje en Miami">Recepción, control y reembalaje en Miami</option>
-              </select>
-            </div>
-          </div>
-
-          <div class="field">
-            <label>Detalles de la Carga / Frecuencia Estimada</label>
-            <textarea id="f-msg" rows="3" placeholder="Kilos aproximados, tipo de mercadería, dudas específicas..."></textarea>
-          </div>
-
-          <button type="submit" class="btn-submit">Enviar Solicitud Comercial</button>
-        </form>
       </div>
 
     </div>
@@ -773,10 +695,6 @@ footer { background: #0f172a; color: #94a3b8; padding: 44px 0 36px 0; font-size:
   <i class="fa-solid fa-arrow-up"></i> Arriba
 </button>
 
-<a id="btn-wa" href="https://wa.me/13054688404" target="_blank">
-  <i class="fa-brands fa-whatsapp fa-lg"></i> WhatsApp
-</a>
-
 <!-- COOKIE BANNER -->
 <div id="cookie-bar">
   <p>Utilizamos cookies esenciales, de análisis (Google Analytics) y tecnología de control de caché para optimizar la velocidad y seguridad. <a href="cookies.html">Saber más</a>.</p>
@@ -813,61 +731,6 @@ window.addEventListener('scroll', function() {
 window.addEventListener('load', function() {
   if (localStorage.getItem('ck')) document.getElementById('cookie-bar').classList.add('hide');
 });
-
-function sendForm(e) {
-  e.preventDefault();
-  
-  if (document.getElementById('hp').value !== "") {
-    console.warn("Bot submission detected.");
-    return false;
-  }
-
-  if (Date.now() - pageLoadTime < 2500) {
-    alert("Por favor completá los datos con calma.");
-    return false;
-  }
-
-  var lastSent = localStorage.getItem('sarexp_last_lead');
-  if (lastSent && (Date.now() - parseInt(lastSent, 10)) < 60000) {
-    alert("Ya recibimos tu consulta. Por favor aguardá 1 minuto antes de enviar otra solicitud.");
-    return false;
-  }
-
-  var btn = e.target.querySelector('.btn-submit');
-  btn.textContent = 'Enviando Solicitud...';
-  btn.disabled = true;
-
-  fetch('https://formularios.sarexp.com/webhook/sarexp-b2b-leads', {
-    method: 'POST',
-    headers: {'Content-Type':'application/json'},
-    body: JSON.stringify({
-      source: 'SAREXP Website Commercial Lead',
-      name: document.getElementById('f-name').value,
-      company: document.getElementById('f-company').value,
-      email: document.getElementById('f-email').value,
-      phone: document.getElementById('f-phone').value,
-      country: document.getElementById('f-country').value,
-      service: document.getElementById('f-service').value,
-      message: document.getElementById('f-msg').value,
-      timestamp: new Date().toISOString()
-    })
-  }).then(function() {
-    localStorage.setItem('sarexp_last_lead', Date.now().toString());
-    btn.textContent = '✓ Solicitud Enviada. Te contactamos a la brevedad.';
-    btn.style.background = '#10b981';
-    if (typeof gtag === 'function') {
-      gtag('event', 'generate_lead', {
-        form_name: 'contacto_b2b',
-        lead_country: document.getElementById('f-country').value
-      });
-    }
-    document.getElementById('form').reset();
-  }).catch(function() {
-    btn.textContent = 'Error. Escribinos directamente por WhatsApp.';
-    btn.style.background = '#dc2626';
-    btn.disabled = false;
-  });
-}
 </script>
 </body>
 </html>
